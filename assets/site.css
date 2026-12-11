@@ -43,3 +43,4 @@ ol.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:2
 ol.steps strong{display:block;color:var(--text)}
 .cta.solid{display:table;margin-top:.6rem;background:var(--primary);color:var(--on-primary)}
 p.note{border-left:3px solid var(--primary);padding:.25rem 0 .25rem 1rem;color:var(--muted)}
+ol.steps .chip{display:table;margin-top:.6rem}

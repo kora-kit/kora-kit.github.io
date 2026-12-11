@@ -35,3 +35,11 @@ article.doc h1{font-size:2rem;margin:1rem 0 .25rem;letter-spacing:-.01em}
 article.doc h2{font-size:1.2rem;margin-top:2rem;margin-bottom:.4rem}
 p.date{color:var(--muted);margin-top:0}
 @media (max-width:30rem){.cta.ghost{margin:.6rem 0 0}nav a{margin-left:.9rem}}
+.platforms .card h2{margin:.75rem 0 .35rem;font-size:1.4rem}
+.platforms .card .chip{margin-bottom:.75rem}
+ol.steps{list-style:none;counter-reset:step;padding:0;margin:1rem 0}
+ol.steps li{counter-increment:step;position:relative;padding:0 0 1.25rem 2.75rem;color:var(--muted)}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:2rem;height:2rem;border-radius:var(--pill);background:var(--container);color:var(--on-container);display:grid;place-items:center;font-weight:700}
+ol.steps strong{display:block;color:var(--text)}
+.cta.solid{display:table;margin-top:.6rem;background:var(--primary);color:var(--on-primary)}
+p.note{border-left:3px solid var(--primary);padding:.25rem 0 .25rem 1rem;color:var(--muted)}
